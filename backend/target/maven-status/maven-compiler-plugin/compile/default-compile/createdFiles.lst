@@ -1,0 +1,13 @@
+com\solvei8\backend\controller\StatsController.class
+com\solvei8\backend\service\TopDefectService.class
+com\solvei8\backend\repository\MachineEventRepository.class
+com\solvei8\backend\dto\StatsResponseDTO.class
+com\solvei8\backend\controller\EventController.class
+com\solvei8\backend\dto\TopDefectLineDTO.class
+com\solvei8\backend\util\HashUtil.class
+com\solvei8\backend\controller\TopDefectController.class
+com\solvei8\backend\model\MachineEvent.class
+com\solvei8\backend\service\EventIngestionService.class
+com\solvei8\backend\service\StatsService.class
+com\solvei8\backend\BackendApplication.class
+com\solvei8\backend\dto\EventRequestDTO.class

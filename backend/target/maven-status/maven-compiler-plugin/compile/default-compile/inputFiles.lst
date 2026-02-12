@@ -1,0 +1,13 @@
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\BackendApplication.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\controller\EventController.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\controller\StatsController.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\controller\TopDefectController.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\dto\EventRequestDTO.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\dto\StatsResponseDTO.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\dto\TopDefectLineDTO.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\model\MachineEvent.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\repository\MachineEventRepository.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\service\EventIngestionService.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\service\StatsService.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\service\TopDefectService.java
+C:\Short film\Stories\Resumes\backend\src\main\java\com\solvei8\backend\util\HashUtil.java
